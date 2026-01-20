@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Home",
+    "reserve": "Reserve",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "home": {
+    "title": "Manage your reservations with ease",
+    "description": "No more long waits! Book your spot, track your position in real-time and enjoy your time.",
+    "makeReservation": "Make a reservation",
+    "connect": "Log in",
+    "whyChoose": "Why choose ReserveQ?",
+    "howItWorks": "How it works?",
+    "readyToStart": "Ready to start?",
+    "joinUsers": "Join thousands of satisfied users",
+    "createAccount": "Create a free account",
+    "features": {
+      "easyReservation": {
+        "title": "Easy Reservation",
+        "description": "Book your spot in a few clicks and receive instant confirmation"
+      },
+      "realTime": {
+        "title": "Real Time",
+        "description": "Track your position in the queue in real time"
+      },
+      "qrCode": {
+        "title": "QR Code",
+        "description": "Get a unique QR code to quickly validate your presence"
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Be alerted when your turn approaches"
+      }
+    },
+    "steps": {
+      "step1": {
+        "title": "Choose the establishment",
+        "description": "Browse our list of partner establishments"
+      },
+      "step2": {
+        "title": "Reserve your spot",
+        "description": "Indicate the number of people and desired time"
+      },
+      "step3": {
+        "title": "Receive your QR code",
+        "description": "Present it upon arrival for validation"
+      }
+    }
+  },
+  "auth": {
+    "register": {
+      "title": "Sign Up",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Sign Up",
+      "submitting": "Signing up...",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Log In"
+    },
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Log In",
+      "submitting": "Logging in...",
+      "noAccount": "No account?",
+      "registerLink": "Sign Up"
+    },
+    "errors": {
+      "allFieldsRequired": "All fields are required",
+      "nameMinLength": "First name and last name must be at least 2 characters",
+      "invalidEmail": "Invalid email address",
+      "invalidPhone": "Invalid phone number",
+      "weakPassword": "Password must contain at least 8 characters, one uppercase, one lowercase and one number",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "passwordMismatch": "Passwords do not match",
+      "noInternet": "No Internet connection",
+      "invalidCredentials": "Invalid email or password",
+      "serverError": "An error occurred. Please try again."
+    }
+  },
+  "footer": {
+    "description": "Simplify your reservations and save time",
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  }
+}

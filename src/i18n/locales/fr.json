@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "reserve": "Réserver",
+    "login": "Connexion",
+    "signup": "S'inscrire"
+  },
+  "home": {
+    "title": "Gérez vos réservations en toute simplicité",
+    "description": "Fini les longues attentes ! Réservez votre place, suivez votre position en temps réel et profitez de votre temps.",
+    "makeReservation": "Faire une réservation",
+    "connect": "Se connecter",
+    "whyChoose": "Pourquoi choisir ReserveQ ?",
+    "howItWorks": "Comment ça marche ?",
+    "readyToStart": "Prêt à commencer ?",
+    "joinUsers": "Rejoignez des milliers d'utilisateurs satisfaits",
+    "createAccount": "Créer un compte gratuitement",
+    "features": {
+      "easyReservation": {
+        "title": "Réservation Facile",
+        "description": "Réservez votre place en quelques clics et recevez une confirmation instantanée"
+      },
+      "realTime": {
+        "title": "Temps Réel",
+        "description": "Suivez votre position dans la file d'attente en temps réel"
+      },
+      "qrCode": {
+        "title": "QR Code",
+        "description": "Recevez un QR code unique pour valider votre présence rapidement"
+      },
+      "notifications": {
+        "title": "Notifications",
+        "description": "Soyez alerté lorsque votre tour approche"
+      }
+    },
+    "steps": {
+      "step1": {
+        "title": "Choisissez l'établissement",
+        "description": "Parcourez notre liste d'établissements partenaires"
+      },
+      "step2": {
+        "title": "Réservez votre place",
+        "description": "Indiquez le nombre de personnes et l'heure souhaitée"
+      },
+      "step3": {
+        "title": "Recevez votre QR code",
+        "description": "Présentez-le à votre arrivée pour validation"
+      }
+    }
+  },
+  "auth": {
+    "register": {
+      "title": "Inscription",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "submit": "S'inscrire",
+      "submitting": "Inscription en cours...",
+      "haveAccount": "Déjà un compte ?",
+      "loginLink": "Se connecter"
+    },
+    "login": {
+      "title": "Connexion",
+      "email": "Email",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "submitting": "Connexion en cours...",
+      "noAccount": "Pas de compte ?",
+      "registerLink": "S'inscrire"
+    },
+    "errors": {
+      "allFieldsRequired": "Tous les champs sont requis",
+      "nameMinLength": "Le prénom et le nom doivent contenir au moins 2 caractères",
+      "invalidEmail": "L'adresse email est invalide",
+      "invalidPhone": "Le numéro de téléphone est invalide (ex: 06 12 34 56 78)",
+      "weakPassword": "Le mot de passe doit contenir au moins 8 caractères, une majuscule, une minuscule et un chiffre",
+      "passwordMinLength": "Le mot de passe doit contenir au moins 6 caractères",
+      "passwordMismatch": "Les mots de passe ne correspondent pas",
+      "noInternet": "Pas de connexion Internet",
+      "invalidCredentials": "Email ou mot de passe incorrect",
+      "serverError": "Une erreur est survenue. Veuillez réessayer."
+    }
+  },
+  "footer": {
+    "description": "Simplifiez vos réservations et gagnez du temps",
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "rights": "Tous droits réservés."
+  }
+}
